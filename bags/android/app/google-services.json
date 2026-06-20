@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438657964509",
+    "project_id": "bags-682de",
+    "storage_bucket": "bags-682de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438657964509:android:a151c7dfda9b2f7a16fe34",
+        "android_client_info": {
+          "package_name": "com.example.bags"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpqQCD-ny9WwNMKGQI-YiYh7nU6oAchJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
